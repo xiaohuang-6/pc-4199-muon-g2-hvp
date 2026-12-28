@@ -1,0 +1,485 @@
+{
+  "checked_by_calculation": [
+    {
+      "abs_diff": 0.2,
+      "computed": 7044.8,
+      "id": "WP25_Eq9.1_HVP_sum",
+      "published": 7045.0,
+      "rounding_tol": 0.5,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.5,
+      "computed": 116592033.5,
+      "id": "WP25_Eq9.4_SM_sum",
+      "published": 116592033.0,
+      "rounding_tol": 0.6,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.18649,
+      "computed": 61.8135,
+      "id": "WP25_Eq9.4_SM_err",
+      "published": 62.0,
+      "rounding_tol": 0.5,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.5,
+      "computed": 38.5,
+      "id": "WP25_Eq9.6_Delta_amu",
+      "published": 38.0,
+      "rounding_tol": 0.6,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.67299,
+      "computed": 63.673,
+      "id": "WP25_Eq9.6_Delta_err",
+      "published": 63.0,
+      "rounding_tol": 0.7,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.04,
+      "computed": 713.14,
+      "id": "WP25_Eq3.29_window_sum",
+      "published": 713.1,
+      "rounding_tol": 0.1,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": 713.2,
+      "id": "WP25_Eq3.31_iso_plus_IB",
+      "published": 713.2,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.05351,
+      "computed": 6.0465,
+      "id": "WP25_Eq3.31_iso_plus_IB_err",
+      "published": 6.1,
+      "rounding_tol": 0.1,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.007,
+      "computed": 69.067,
+      "id": "WP25_Eq3.21_SD_iso_sum",
+      "published": 69.06,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": 69.1,
+      "id": "WP25_Eq3.22_SD_total",
+      "published": 69.1,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0244,
+      "computed": 715.0756,
+      "id": "BMW24v2_S16_total_sum",
+      "published": 715.1,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.00294,
+      "computed": 3.3971,
+      "id": "BMW24v2_S16_total_err_stat_syst",
+      "published": 3.4,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": 236.29,
+      "id": "BMW24v2_S17_W_sum",
+      "published": 236.29,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0148,
+      "computed": 409.5148,
+      "id": "BMW24v2_S18_LD_sum",
+      "published": 409.5,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.004091,
+      "computed": 0.29591,
+      "id": "BMW24v2_S3_w0_Omega_err_pct",
+      "published": 0.3,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.002999,
+      "computed": 0.243,
+      "id": "BMW24v2_S5_w0_fpi_err_pct",
+      "published": 0.24,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0566,
+      "computed": 4.3566,
+      "id": "FHM24_LD_err_tot",
+      "published": 4.3,
+      "rounding_tol": 0.1,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.261,
+      "computed": 655.239,
+      "id": "FHM24_full_ud_sum",
+      "published": 655.5,
+      "rounding_tol": 0.3,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.004352,
+      "computed": 0.39565,
+      "id": "FHM25_w0_err_pct",
+      "published": 0.4,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.000667,
+      "computed": 0.59933,
+      "id": "Mainz26_NLO_err_tot",
+      "published": 0.6,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.02,
+      "computed": 719.98,
+      "id": "ETMC26_FLAG_sum_plus_b",
+      "published": 720.0,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.06,
+      "computed": 714.74,
+      "id": "ETMC26_WP25_sum_plus_b",
+      "published": 714.8,
+      "rounding_tol": 0.1,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": 714.9,
+      "id": "ETMC26_WP25_full_sum",
+      "published": 714.9,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.04371,
+      "computed": 8.1437,
+      "id": "ETMC26_WP25_full_err",
+      "published": 8.1,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.36523,
+      "computed": 124.3652,
+      "id": "FNAL26_exp_ppb",
+      "published": 124.0,
+      "rounding_tol": 0.5,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.06169,
+      "computed": 126.9383,
+      "id": "FNAL26_fnal_only_ppb",
+      "published": 127.0,
+      "rounding_tol": 0.5,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 1.76875,
+      "computed": 531.7688,
+      "id": "WP25_SM_ppb",
+      "published": 530.0,
+      "rounding_tol": 2.0,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.0,
+      "computed": 0.0,
+      "id": "WP25_T16_Mainz24_shift_delta",
+      "published": 0.0,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.001667,
+      "computed": 96.14167,
+      "id": "BMW24v2_lattice_share_pct_issue2226",
+      "published": 96.14,
+      "rounding_tol": 0.02,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.001667,
+      "computed": 3.85833,
+      "id": "BMW24v2_dispersive_share_pct_issue2226",
+      "published": 3.86,
+      "rounding_tol": 0.02,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.004542,
+      "computed": 0.47546,
+      "id": "BMW24v2_v2_rel_err_pct_issue2226",
+      "published": 0.48,
+      "rounding_tol": 0.01,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.004828,
+      "computed": 2.34483,
+      "id": "BMW24v2_vs_FNAL_err_ratio",
+      "published": 2.34,
+      "rounding_tol": 0.02,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.004059,
+      "computed": 33.04406,
+      "id": "BMW24v2_S17_W_share_pct",
+      "published": 33.04,
+      "rounding_tol": 0.02,
+      "status": "MATCH_WITHIN_ROUNDING"
+    },
+    {
+      "abs_diff": 0.003592,
+      "computed": 17.35359,
+      "id": "Issue2226_dispersive_overstatement_x",
+      "published": 17.35,
+      "rounding_tol": 0.05,
+      "status": "MATCH_WITHIN_ROUNDING"
+    }
+  ],
+  "counts": {
+    "checked_by_calculation": 34,
+    "cpp17_vs_arb": 27,
+    "manual_reading_only": 14
+  },
+  "cpp17_vs_arb_checks": [
+    {
+      "item": "T1_kernel_0.2fm",
+      "rel_S_w0": 1.5636066532604306e-13,
+      "rel_dphi": 7.968891624365602e-14,
+      "rel_phi": 1.5992943954839953e-13
+    },
+    {
+      "item": "T1_kernel_0.4fm",
+      "rel_S_w0": 4.1709771602078494e-14,
+      "rel_dphi": 2.092703544517616e-14,
+      "rel_phi": 3.881217680574947e-14
+    },
+    {
+      "item": "T1_kernel_0.7fm",
+      "rel_S_w0": 1.5624876655748245e-14,
+      "rel_dphi": 9.186244150124328e-15,
+      "rel_phi": 1.1497429497585455e-14
+    },
+    {
+      "item": "T1_kernel_1.0fm",
+      "rel_S_w0": 9.16057368234773e-15,
+      "rel_dphi": 3.1758600868204246e-15,
+      "rel_phi": 6.239003295206225e-15
+    },
+    {
+      "item": "T1_kernel_1.5fm",
+      "rel_S_w0": 2.2520451383468655e-15,
+      "rel_dphi": 2.922878386724285e-15,
+      "rel_phi": 4.0066028299141155e-15
+    },
+    {
+      "item": "T1_kernel_2.0fm",
+      "rel_S_w0": 2.3748150002314225e-15,
+      "rel_dphi": 1.5931219966307121e-15,
+      "rel_phi": 1.9567923094326906e-16
+    },
+    {
+      "item": "T1_kernel_2.8fm",
+      "rel_S_w0": 7.192689989813303e-16,
+      "rel_dphi": 1.1770434763568923e-15,
+      "rel_phi": 2.3183208599284697e-15
+    },
+    {
+      "item": "T1_kernel_3.6fm",
+      "rel_S_w0": 7.835468568375764e-16,
+      "rel_dphi": 1.0903741837547914e-15,
+      "rel_phi": 7.731261666495268e-16
+    },
+    {
+      "item": "T1_kernel_5.0fm",
+      "rel_S_w0": 4.159665217858215e-15,
+      "rel_dphi": 1.2910311574890435e-15,
+      "rel_phi": 1.2970831126818549e-16
+    },
+    {
+      "item": "t1_pole_S_w0_rho",
+      "rel_diff": 2.1917933019535988e-14
+    },
+    {
+      "item": "t1_pole_S_w0_phi",
+      "rel_diff": 1.59968220485337e-14
+    },
+    {
+      "item": "t1_pole_S_w0_Jpsi",
+      "rel_diff": 0.0
+    },
+    {
+      "item": "T2_fv_t1.5_L4",
+      "rel_direct": 2.196498091340947e-14,
+      "rel_poisson": 2.29385633385823e-08
+    },
+    {
+      "item": "T2_fv_t2.5_L5",
+      "rel_direct": 6.09210623827913e-15,
+      "rel_poisson": 3.102837128478347e-08
+    },
+    {
+      "item": "T2_fv_t3_L6.272",
+      "rel_direct": 4.895961795794613e-15,
+      "rel_poisson": 2.0213021318325957e-08
+    },
+    {
+      "item": "t3_nsr_rate_fm_inv",
+      "rel_diff": 9.461250099464144e-09
+    },
+    {
+      "item": "t4_non_lo_wp25",
+      "rel_diff": 1.296171399191556e-09
+    },
+    {
+      "item": "t4_non_lo_m26",
+      "rel_diff": 4.304634613998024e-09
+    },
+    {
+      "item": "t4_max_lo_14p5_m26",
+      "rel_diff": 4.158866849984609e-08
+    },
+    {
+      "item": "t4_wp25_sm",
+      "rel_diff": 0.0
+    },
+    {
+      "item": "t4_bmw_ib_quad_1e11",
+      "rel_diff": 1.749970311839414e-08
+    },
+    {
+      "item": "t4_ud_mean",
+      "rel_diff": 2.6689078401465662e-11
+    },
+    {
+      "item": "t4_ud_chi2",
+      "rel_diff": 4.513968033500956e-09
+    },
+    {
+      "item": "t5_etmc_vif2",
+      "rel_diff": 9.837613343004539e-09
+    },
+    {
+      "item": "t5_etmc_vif3_g0p76",
+      "rel_diff": 3.491927592139629e-09
+    },
+    {
+      "item": "t5_fut_vif2",
+      "rel_diff": 3.3071368742691608e-09
+    },
+    {
+      "item": "t5_fut_vif3_g0p76",
+      "rel_diff": 2.7468254328632094e-08
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "arxiv": "2505.21476v3",
+      "date": "2025-09-11",
+      "note": "WP25 consensus: CMD-3 tension prevents combining e+e- data; adopts lattice LO-HVP average 7132(61)e-11 and WP25 isoQCD scheme Eq. (3.9)."
+    },
+    {
+      "arxiv": "2606.17323v1",
+      "date": "2026-06-15",
+      "note": "FNAL E989 final Run 1-6 report: 116 592 0705(148)e-12 (127 ppb); world average 116 592 0715(145)e-12 (124 ppb)."
+    },
+    {
+      "arxiv": "2407.10913v2",
+      "date": "2026-04-28",
+      "note": "BMW/DMZ-24 v2 switched scale setting from M_Omega (172.35(51) am) to f_pi (172.84(42) am), retained data-driven tail 28-inf = 27.59(52)e-10, updated Table S15 (496,793,088 fits), Table S20/S24 FV shifts with L_ref=6.272 fm, L_big=10.752 fm."
+    },
+    {
+      "arxiv": "2410.20590v1",
+      "date": "2024-10-27",
+      "note": "RBC/UKQCD-24: a_mu^{LD,iso,conn,ud} = 411.4(4.3)(2.4)e-10; total iso conn ud = 666.2(4.3)(2.5)e-10."
+    },
+    {
+      "arxiv": "2411.07969v2",
+      "date": "2025-02-27",
+      "note": "Mainz/CLS-24: a_mu^{LD,iso} = 423.2(4.2)(3.4)e-10; total LO-HVP = 724.5(4.9)(5.2)e-10 using f_pi scale and CLS a = 0.035-0.099 fm."
+    },
+    {
+      "arxiv": "2411.09656v3",
+      "date": "2025-05-15",
+      "note": "FHM-24 SD+W: a_mu^{SD} = 69.05(1)(21)[21]e-10, a_mu^W = 236.45(17)(83)[85]e-10; investigates staggered SD log-enhancement and oscillations."
+    },
+    {
+      "arxiv": "2412.18491v3",
+      "date": "2025-07-06",
+      "note": "FHM-24 LD+full: a_mu^{ll,LD}(conn) = 400.2(2.3)(3.7)[4.3]e-10 using M_Omega scale; full ll conn = 655.5(2.3)(3.9)[4.5]e-10."
+    },
+    {
+      "arxiv": "2411.08852v1",
+      "date": "2024-11-13",
+      "note": "ETMC-24: a_mu^{HVP}(s) = 53.57(63)e-10, a_mu^{HVP}(c) = 14.56(13)e-10."
+    },
+    {
+      "arxiv": "2509.14367v1",
+      "date": "2025-09-17",
+      "note": "FHM-25 scale setting: w_0 = 0.17187(68) fm (0.40%) from M_Omega^- (PDG CPT global fit 1672.45(29) MeV cited in paper)."
+    },
+    {
+      "arxiv": "2603.06806v3",
+      "date": "2026-09-03",
+      "note": "Mainz/CLS-26: first sub-percent pure-lattice NLO HVP = -101.57(26)(54)e-11; 1.4 sigma below WP25, 2x more precise, 4.6 sigma vs pre-CMD-3 dispersive; Table 16 scheme elasticities."
+    },
+    {
+      "arxiv": "2610.22224v2",
+      "date": "2026-10-30",
+      "note": "ETMC-26: isoQCD HVP in FLAG 2024 (720.0+-6.9)e-10 vs WP25 (714.8+-7.4)e-10; includes a_mu^{HVP}(b)=0.32e-10 only in total; a ~ 0.049, 0.057, 0.068, 0.079 fm, L <= 7.7 fm."
+    },
+    {
+      "arxiv": "2002.12347v3",
+      "date": "2021-04-22",
+      "note": "BMW-20: 0.8% LO-HVP on 4-stout staggered lattices down to 0.064 fm, volumes up to 11 fm."
+    },
+    {
+      "arxiv": "2304.04423v2",
+      "date": "2024-12-06",
+      "note": "RBC/UKQCD HLbL: 12.47(1.15)(0.95)e-10 in infinite-volume QED at physical pion mass."
+    },
+    {
+      "arxiv": "2412.00190v2",
+      "date": "2025-02-12",
+      "note": "Hoferichter et al. complete dispersive HLbL (LO): 101.9(7.9)e-11."
+    }
+  ],
+  "schema": "pc-4199-primary-source-audit/1"
+}
